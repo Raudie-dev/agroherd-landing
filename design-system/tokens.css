@@ -1,0 +1,61 @@
+/* ==========================================================================
+   AgroHerd Design System Tokens
+   Extraído de la identidad oficial de marca AgroHerd
+   Compatible con importación a Figma Variables (html.to.design)
+   ========================================================================== */
+
+:root {
+  /* Brand Colors (Oficial AgroHerd Design System) */
+  --ah-green-deep: #0B2D1B;        /* Principal (Dark Base) */
+  --ah-green-deep-hover: #124229;
+  --ah-green-signal: #22C55E;      /* Acento (Vibrant Green) */
+  --ah-green-signal-hover: #16A34A;
+  --ah-green-leaf: #22C55E;        /* #22C55E sobre #0B2D1B (Ratio 5.9:1 WCAG) */
+  --ah-green-tint: #EAF8EF;        /* Fondo suave positivo / activo */
+  --ah-green-tint-border: #B7EBC9;
+
+  /* Neutrals */
+  --ah-bg-canvas: #F8FAF7;         /* Fondo (Canvas Base cálido y orgánico) */
+  --ah-bg-surface: #FFFFFF;        /* Tarjetas y contenedores */
+  --ah-bg-subtle: #F2F5F1;         /* Inputs y bloques secundarios */
+  --ah-border-subtle: #DCE4DD;
+  --ah-border-strong: #697A70;     /* Contraste >= 3:1 para bordes de input */
+
+  /* Text */
+  --ah-text-primary: #0B2D1B;
+  --ah-text-secondary: #3D5245;
+  --ah-text-muted: #5C6E63;
+  --ah-text-on-dark: #FFFFFF;
+  --ah-text-on-signal: #062111;
+
+  /* Semantic States */
+  --ah-error-text: #7A1227;        /* Destacado (Alert & Urgent · Ratio 8.4:1 sobre #F8FAF7) */
+  --ah-error-bg: #FDF2F4;
+  --ah-error-border: #7A1227;
+  --ah-warning-text: #92400E;
+  --ah-warning-bg: #FFFBEB;
+  --ah-warning-border: #D97706;
+  --ah-info-text: #0B2D1B;
+  --ah-info-bg: #EAF8EF;
+  --ah-info-border: #22C55E;
+
+  /* Typography */
+  --ah-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ah-font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ah-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --ah-radius-sm: 6px;
+  --ah-radius-md: 10px;
+  --ah-radius-lg: 16px;
+  --ah-radius-xl: 24px;
+  --ah-radius-full: 9999px;
+
+  /* Shadows */
+  --ah-shadow-sm: 0 1px 2px rgba(8, 36, 23, 0.06);
+  --ah-shadow-md: 0 8px 24px rgba(8, 36, 23, 0.08);
+  --ah-shadow-lg: 0 20px 44px rgba(8, 36, 23, 0.12);
+
+  /* Focus Ring */
+  --ah-focus-ring: 0 0 0 3px rgba(0, 182, 39, 0.28);
+}

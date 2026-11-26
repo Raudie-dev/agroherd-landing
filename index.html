@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AgroHerd — Tecnología moderna para mejores rodeos. Trazabilidad RFID, lectores handheld, portales de manga y operación offline.">
+  <title>AgroHerd — Tecnología Moderna para Mejores Rodeos</title>
+  <link rel="icon" type="image/png" href="./assets/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./design-system/tokens.css?v=2">
+  <link rel="stylesheet" href="./landing.css?v=30">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- =====================================================================
+       HEADER / NAVEGACIÓN PRINCIPAL
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="site-logo" href="#inicio" aria-label="AgroHerd — Ir al inicio">
+        <img src="./assets/brand/logo-vertical.png" alt="AgroHerd" width="142" height="53">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menú</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyecto">El Proyecto</a></li>
+          <li><a href="#sistema">El Sistema</a></li>
+          <li><a href="#modulos">Módulos</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-deep" command="show-modal" commandfor="demo-dialog" data-open-demo>
+          Solicitar demo
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- ===================================================================
+         SECCIÓN 1 · HERO EDITORIAL (Tipografía gigante + Vaca RFID + Tarjeta)
+         =================================================================== -->
+    <section id="inicio" class="hero-section" tabindex="-1">
+      <div class="container hero-stage">
+        <!-- Tipografía gigante en el fondo -->
+        <h1 class="hero-display-bg">
+          AGRO <span class="hero-accent">HERD</span>
+        </h1>
+
+        <!-- Anillo orbital sutil detrás del sujeto -->
+        <svg class="hero-orbit" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+          <ellipse cx="300" cy="210" rx="220" ry="115" transform="rotate(-18 300 210)" stroke="currentColor" stroke-width="2"></ellipse>
+        </svg>
+
+        <!-- Imagen recortada centrada de la vaca con caravana -->
+        <div class="hero-subject">
+          <img
+            src="./assets/images/cow-hero.png"
+            alt="Vaca Holstein identificada con caravana amarilla RFID 11158"
+            fetchpriority="high"
+            width="455"
+            height="450"
+          >
+        </div>
+
+        <!-- Fila inferior centrada debajo de la vaca -->
+        <div class="hero-bottom-bar">
+          <div class="hero-bottom-copy">
+            <p class="hero-subtitle">
+              Control individual en tiempo real, lectura <strong>RFID handheld</strong> y operación <strong>100% offline</strong> para cada animal de tu rodeo.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-pill btn-deep btn-lg" command="show-modal" commandfor="demo-dialog" data-open-demo>
+                Solicitar demo
+                <span aria-hidden="true">↗</span>
+              </button>
+              <a class="btn btn-pill btn-white-outline btn-lg" href="#sistema">
+                Ver el sistema
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 2 · EL PROYECTO (4 tarjetas limpias centradas + Barra oscura)
+         =================================================================== -->
+    <section id="proyecto" class="section section-surface" tabindex="-1">
+      <div class="container">
+        <div class="section-centered-head reveal">
+          <span class="kicker-label">EL PROYECTO</span>
+          <h2>Soluciones simples para el campo moderno</h2>
+          <p>Todo lo que necesitas para conectar la manga, el potrero y la oficina sin depender de planillas en papel ni señal móvil.</p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <div class="offer-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h3>Trazabilidad RFID</h3>
+            <p>Identificación individual instantánea mediante bastones y portales sin errores de tipeo.</p>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h.01"></path>
+                <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
+                <path d="M5 12.859a10 10 0 0 1 14 0"></path>
+                <path d="M2 8.82a15 15 0 0 1 20 0"></path>
+              </svg>
+            </div>
+            <h3>Monitoreo en Vivo</h3>
+            <p>Supervisa estado de portales, antenas y batería de lectores desde un solo panel.</p>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Datos para Decidir</h3>
+            <p>Historial de pesajes, vacunación y movimientos por lote consolidados al instante.</p>
+          </article>
+
+          <article class="offer-card reveal">
+            <div class="offer-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Campo 100% Offline</h3>
+            <p>Cola local segura en dispositivos para trabajar en el potrero aunque no haya señal.</p>
+          </article>
+        </div>
+
+        <div class="centered-link-wrap reveal">
+          <a class="text-arrow-link" href="#modulos">
+            Explorar todos los módulos
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Bloque visual destacado con caravanas reales -->
+        <div class="project-photo-feature reveal">
+          <div class="feature-copy">
+            <span class="kicker-label">IDENTIFICACIÓN INDIVIDUAL</span>
+            <h3>Cada caravana conectada a su historia clínica y productiva</h3>
+            <p>Desde el primer pesaje hasta cada movimiento de potrero o vacunación, cada animal mantiene su registro unificado y auditable.</p>
+          </div>
+          <div class="feature-media">
+            <img
+              src="./assets/images/cattle-tags.jpg"
+              alt="Ganado bovino identificado con caravanas amarillas numeradas"
+              width="1024"
+              height="536"
+              loading="lazy"
+            >
+            <span class="feature-tag-pill">Caravana #406469 · Trazada</span>
+          </div>
+        </div>
+
+        <!-- Barra oscura de 4 métricas centradas -->
+        <dl class="stats-bar reveal" aria-label="Métricas principales de AgroHerd">
+          <div class="stats-bar-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+            <dd>100%</dd>
+            <dt>Operación en manga</dt>
+          </div>
+
+          <div class="stats-bar-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+            <dd>99.8%</dd>
+            <dt>Precisión de lectura</dt>
+          </div>
+
+          <div class="stats-bar-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="m16 11 2 2 4-4"></path>
+            </svg>
+            <dd>4 Roles</dd>
+            <dt>Seguridad RBAC</dt>
+          </div>
+
+          <div class="stats-bar-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M3 3v18h18"></path>
+              <path d="m19 9-5 5-4-4-3 3"></path>
+            </svg>
+            <dd>0</dd>
+            <dt>Pérdida de datos</dt>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 3 · EL SISTEMA (Showcase Amplio + Mobile Superpuesto)
+         =================================================================== -->
+    <section id="sistema" class="section" tabindex="-1">
+      <div class="container">
+        <div class="system-centered-head reveal">
+          <span class="kicker-label">EL SISTEMA</span>
+          <h2>Tecnología que crece con tu rodeo</h2>
+          <p>
+            Captura eventos en manga sin conexión y sincronízalos automáticamente en un tablero claro para todo tu equipo.
+          </p>
+
+          <ul class="inline-check-list">
+            <li>Lectura RFID continua</li>
+            <li>Cola local offline-first</li>
+            <li>Control por 4 roles RBAC</li>
+          </ul>
+        </div>
+
+        <!-- Showcase Amplio: Módulo Dispositivos + Teléfono superpuesto -->
+        <div class="showcase-stage reveal" id="analitica" tabindex="-1">
+          <!-- Ventana Web del Módulo Handhelds -->
+          <div class="browser-frame">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="browser-url">app.agroherd.com/dispositivos</span>
+              <div class="bento-tabs" role="tablist" aria-label="Vistas del módulo de dispositivos">
+                <button type="button" class="device-tab" role="tab" aria-selected="true" data-device-view="list">Lectores</button>
+                <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-view="pair">Vincular</button>
+                <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-view="detail">Detalle HH-01</button>
+              </div>
+            </div>
+
+            <div class="browser-module-body">
+              <!-- VISTA 1: Lectores Handheld -->
+              <div class="device-view" data-view-panel="list">
+                <div class="mod-head">
+                  <div>
+                    <span class="mod-kicker">DISPOSITIVOS · HANDHELD RFID</span>
+                    <h3>Lectores Handheld</h3>
+                    <p>Visualiza el estado en tiempo real, batería, cola offline y vinculación de tus bastones.</p>
+                  </div>
+                  <div class="mod-head-actions">
+                    <a class="mod-btn-ghost" href="./modules/devices/index.html">Ver Portales</a>
+                    <a class="mod-btn-primary" href="./modules/devices/index.html">+ Registrar Handheld</a>
+                  </div>
+                </div>
+
+                <div class="mod-kpi-row">
+                  <div class="mod-kpi">
+                    <small>Equipos registrados</small>
+                    <strong>4</strong>
+                  </div>
+                  <div class="mod-kpi">
+                    <small>Conectados ahora</small>
+                    <strong class="text-accent">2</strong>
+                  </div>
+                  <div class="mod-kpi">
+                    <small>Lecturas en cola offline</small>
+                    <strong>180</strong>
+                  </div>
+                  <div class="mod-kpi">
+                    <small>Alertas de batería</small>
+                    <strong class="text-alert">1</strong>
+                  </div>
+                </div>
+
+                <div class="mod-cards-grid">
+                  <article class="hh-card">
+                    <div class="hh-top">
+                      <div>
+                        <strong>Bastón Manga Norte #01</strong>
+                        <small>Allflex RS420 · Bluetooth 5.0</small>
+                      </div>
+                      <span class="hh-status hh-ok">● Conectado</span>
+                    </div>
+                    <div class="hh-stats">
+                      <div>
+                        <small>Batería · 88%</small>
+                        <div class="hh-bar"><span style="width: 88%;"></span></div>
+                      </div>
+                      <div>
+                        <small>Cola offline</small>
+                        <strong>0 lecturas</strong>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="hh-card">
+                    <div class="hh-top">
+                      <div>
+                        <strong>Handheld Corral Sur #02</strong>
+                        <small>Agrident AWR300 · Wi-Fi + BT</small>
+                      </div>
+                      <span class="hh-status hh-sync">● Sincronizando</span>
+                    </div>
+                    <div class="hh-stats">
+                      <div>
+                        <small>Batería · 64%</small>
+                        <div class="hh-bar"><span style="width: 64%;"></span></div>
+                      </div>
+                      <div>
+                        <small>Cola offline</small>
+                        <strong>142 lecturas</strong>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="hh-card">
+                    <div class="hh-top">
+                      <div>
+                        <strong>Lector Terneros #03</strong>
+                        <small>Gallagher HR5 · Bluetooth</small>
+                      </div>
+                      <span class="hh-status hh-low">● Batería baja</span>
+                    </div>
+                    <div class="hh-stats">
+                      <div>
+                        <small>Batería · 14%</small>
+                        <div class="hh-bar hh-bar-low"><span style="width: 14%;"></span></div>
+                      </div>
+                      <div>
+                        <small>Cola offline</small>
+                        <strong>38 lecturas</strong>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+
+              <!-- VISTA 2: Vincular nuevo Handheld -->
+              <div class="device-view" data-view-panel="pair" hidden>
+                <div class="mod-head">
+                  <div>
+                    <span class="mod-kicker">ALTA DE EQUIPO</span>
+                    <h3>Vincular nuevo Handheld</h3>
+                    <p>Empareja el lector por Bluetooth/USB, identifícalo físicamente y asígnalo a un establecimiento.</p>
+                  </div>
+                  <a class="mod-btn-ghost" href="./modules/devices/index.html">Abrir flujo completo</a>
+                </div>
+
+                <div class="mod-stepper" aria-hidden="true">
+                  <span class="is-current">1. Detectar e Identificar</span>
+                  <span>2. Registro y Asignación</span>
+                  <span>3. Vinculación y Prueba</span>
+                </div>
+
+                <div class="mod-two-col">
+                  <div class="mod-subbox">
+                    <h4>Equipos detectados cerca (Bluetooth / USB)</h4>
+                    <div class="detected-item">
+                      <div>
+                        <strong>Allflex RS420-8841</strong>
+                        <small>MAC: 00:1A:7D:DA:88:41 · Señal: -46 dBm</small>
+                      </div>
+                      <span class="hh-status hh-ok">● Disponible</span>
+                    </div>
+                    <div class="detected-item">
+                      <div>
+                        <strong>Agrident AWR300-109</strong>
+                        <small>MAC: 00:18:44:99:10:09 · Señal: -62 dBm</small>
+                      </div>
+                      <span class="hh-status hh-ok">● Disponible</span>
+                    </div>
+                  </div>
+
+                  <div class="mod-subbox">
+                    <h4>Registro manual por N° de Serie</h4>
+                    <p class="mod-subcopy">Si el equipo aún no aparece por Bluetooth, ingresa su código de serie o escanea el QR.</p>
+                    <div class="fake-input">Ej. RS420-2026-008841</div>
+                    <a class="mod-btn-primary mod-btn-full" href="./modules/devices/index.html">Continuar con código</a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- VISTA 3: Detalle de Handheld HH-01 -->
+              <div class="device-view" data-view-panel="detail" hidden>
+                <div class="mod-head">
+                  <div>
+                    <span class="mod-kicker">DETALLE DE HANDHELD · HH-01</span>
+                    <h3>Bastón Manga Norte #01</h3>
+                    <p>Allflex RS420 · MAC 00:1A:7D:DA:71:13 · Firmware v3.4.2</p>
+                  </div>
+                  <span class="hh-status hh-ok">● Conectado · 88% Batería</span>
+                </div>
+
+                <div class="mod-two-col">
+                  <div class="mod-subbox">
+                    <h4>Telemetría y Capacidades Técnicas</h4>
+                    <dl class="spec-mini-grid">
+                      <div>
+                        <dt>Estándar RFID</dt>
+                        <dd>ISO 11784 / 11785</dd>
+                      </div>
+                      <div>
+                        <dt>Frecuencia</dt>
+                        <dd>134.2 kHz</dd>
+                      </div>
+                      <div>
+                        <dt>Memoria interna</dt>
+                        <dd>12,400 / 100,000 IDs</dd>
+                      </div>
+                      <div>
+                        <dt>Interfaz activa</dt>
+                        <dd>Bluetooth SPP + BLE</dd>
+                      </div>
+                    </dl>
+                  </div>
+
+                  <div class="mod-subbox">
+                    <h4>Flujo de Interacción y Lectura</h4>
+                    <div class="spec-row-item">
+                      <span>Confirmación sonora + vibración</span>
+                      <span class="toggle-on" aria-hidden="true">✓</span>
+                    </div>
+                    <div class="spec-row-item">
+                      <span>Sincronización automática en segundo plano</span>
+                      <span class="toggle-on" aria-hidden="true">✓</span>
+                    </div>
+                    <a class="mod-btn-primary mod-btn-full" href="./modules/devices/index.html">Configurar en prototipo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Teléfono Móvil superpuesto en la esquina inferior izquierda -->
+          <div class="phone-mockup" aria-label="Aplicación móvil AgroHerd">
+            <img
+              src="./assets/images/mobile-app.png"
+              alt="Pantalla de inicio de la aplicación móvil AgroHerd — Software de Gestión Ganadera"
+              width="250"
+              height="540"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 4 · MÓDULOS DEL ECOSISTEMA
+         =================================================================== -->
+    <section id="modulos" class="section section-surface" tabindex="-1">
+      <div class="container">
+        <div class="section-centered-head reveal">
+          <span class="kicker-label">MÓDULOS DEL ECOSISTEMA</span>
+          <h2>Herramientas diseñadas para cada rol en el campo</h2>
+          <p>Cada módulo cubre una etapa clave de la operación ganadera, desde el control de acceso hasta la gestión sanitaria.</p>
+        </div>
+
+        <div class="trio-grid">
+          <article class="trio-card reveal">
+            <div class="trio-top">
+              <span class="trio-num">01</span>
+              <h3>Autenticación &amp; Roles</h3>
+            </div>
+            <p>Inicio de sesión claro, recuperación de acceso en 3 pasos y permisos diferenciados para cada integrante del establecimiento.</p>
+          </article>
+
+          <article class="trio-card trio-card-dark reveal">
+            <div class="trio-top">
+              <span class="trio-num">02</span>
+              <h3>Handhelds &amp; Portales RFID</h3>
+            </div>
+            <p>Vinculación guiada de bastones Bluetooth/USB, monitoreo de batería, cola offline y topología de portales en manga.</p>
+          </article>
+
+          <article class="trio-card reveal">
+            <div class="trio-top">
+              <span class="trio-num">03</span>
+              <h3>Sanidad, Pesajes &amp; Lotes</h3>
+            </div>
+            <p>Historial clínico y productivo por animal para tomar decisiones rápidas en corral o desde la oficina.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECCIÓN 5 · EL EQUIPO (Layout Asimétrico: Intro Izquierda + 2x2 Derecha)
+         =================================================================== -->
+    <section id="equipo" class="section" tabindex="-1">
+      <div class="container team-layout">
+        <div class="team-intro reveal">
+          <span class="kicker-label">EL EQUIPO</span>
+          <h2>Las personas detrás de AgroHerd</h2>
+          <p>Un equipo multidisciplinario que une visión comercial, ingeniería de software e integración directa con tecnología de campo.</p>
+          <div class="team-summary-pill">
+            <span class="summary-dot" aria-hidden="true"></span>
+            <span>4 especialistas · Software + Campo</span>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">EM</div>
+            <div class="team-card-body">
+              <div class="team-card-head">
+                <div>
+                  <h3>Eduardo Medina</h3>
+                  <span class="team-role">Comercial</span>
+                </div>
+                <span class="team-discipline-icon" aria-hidden="true" title="Área Comercial">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 3v18h18"></path>
+                    <path d="m19 9-5 5-4-4-3 3"></path>
+                  </svg>
+                </span>
+              </div>
+              <p>Estrategia comercial, relación con establecimientos ganaderos y validación del mercado.</p>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">RD</div>
+            <div class="team-card-body">
+              <div class="team-card-head">
+                <div>
+                  <h3>Raulymar De Abreu</h3>
+                  <span class="team-role">Senior Software Developer</span>
+                </div>
+                <span class="team-discipline-icon" aria-hidden="true" title="Desarrollo de Software">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <p>Desarrollo de interfaces, sistema de diseño y experiencia fluida en web y móvil.</p>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">JA</div>
+            <div class="team-card-body">
+              <div class="team-card-head">
+                <div>
+                  <h3>Juan Diego Arana Perez</h3>
+                  <span class="team-role">Senior Software Developer</span>
+                </div>
+                <span class="team-discipline-icon" aria-hidden="true" title="Desarrollo de Software">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <p>Módulos centrales, sincronización offline y lógica operativa de trazabilidad.</p>
+            </div>
+          </article>
+
+          <article class="team-card reveal">
+            <div class="team-avatar" aria-hidden="true">EE</div>
+            <div class="team-card-body">
+              <div class="team-card-head">
+                <div>
+                  <h3>Erick Escobar</h3>
+                  <span class="team-role">Tech Lead</span>
+                </div>
+                <span class="team-discipline-icon" aria-hidden="true" title="Arquitectura y Liderazgo Técnico">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </span>
+              </div>
+              <p>Liderazgo técnico, arquitectura del sistema, integración RFID y calidad.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/brand/logo-vertical-white-clean.png" alt="AgroHerd" width="134" height="48">
+        <span>Gestión Ganadera Inteligente</span>
+      </div>
+
+      <nav class="footer-links" aria-label="Enlaces del pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#proyecto">El Proyecto</a>
+        <a href="#sistema">El Sistema</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#equipo">Equipo</a>
+        <a href="./modules/auth/index.html">Autenticación</a>
+        <a href="./modules/devices/index.html">Dispositivos</a>
+      </nav>
+
+      <p class="footer-copy">© 2026 AgroHerd · Identidad oficial de marca.</p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL NATIVO <dialog>: Solicitud de Demo
+       ===================================================================== -->
+  <dialog id="demo-dialog" class="demo-dialog" closedby="any" aria-labelledby="demo-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span class="kicker-label">DEMO GUIADA</span>
+        <h1 id="demo-dialog-title">Solicitar acceso a AgroHerd</h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" value="cancel" aria-label="Cerrar ventana">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <form id="demo-form" class="dialog-form" novalidate>
+      <div class="form-field">
+        <label for="demo-name">Nombre y apellido</label>
+        <input id="demo-name" name="name" type="text" required placeholder="Ej. Martín Gómez" autocomplete="name" autofocus>
+      </div>
+
+      <div class="form-field">
+        <label for="demo-farm">Establecimiento / Empresa</label>
+        <input id="demo-farm" name="farm" type="text" required placeholder="Ej. Estancia La Esperanza">
+      </div>
+
+      <div class="form-row">
+        <div class="form-field">
+          <label for="demo-email">Correo electrónico</label>
+          <input id="demo-email" name="email" type="email" required placeholder="martin@estancia.com" autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label for="demo-herd">Tamaño del rodeo</label>
+          <select id="demo-herd" name="herd">
+            <option value="small">Hasta 500 cabezas</option>
+            <option value="medium" selected>500 a 2.500 cabezas</option>
+            <option value="large">Más de 2.500 cabezas</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="demo-feedback" class="form-feedback" role="status" hidden></p>
+
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-outline" id="btn-demo-cancel">Cancelar</button>
+        <button type="submit" class="btn btn-deep">Enviar solicitud</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="./landing.js"></script>
+</body>
+</html>
