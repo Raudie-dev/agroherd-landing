@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./design-system/tokens.css?v=2">
-  <link rel="stylesheet" href="./landing.css?v=30">
+  <link rel="stylesheet" href="./landing.css?v=48">
 </head>
 <body>
   <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
@@ -60,43 +60,44 @@
 
   <main id="contenido-principal">
     <!-- ===================================================================
-         SECCIÓN 1 · HERO EDITORIAL (Tipografía gigante + Vaca RFID + Tarjeta)
+         SECCIÓN 1 · HERO ESCÉNICO 3D (AGRO HERD detrás de colinas + Badges)
          =================================================================== -->
     <section id="inicio" class="hero-section" tabindex="-1">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/images/hero-rancher-cattle.jpg"
+          alt=""
+          class="hero-bg-img"
+          fetchpriority="high"
+          width="1408"
+          height="792"
+        >
+      </div>
+
+      <p class="hero-display-bg" aria-hidden="true">AGRO HERD</p>
+
+      <div class="hero-foreground" aria-hidden="true">
+        <img
+          src="./assets/images/hero-rancher-cutout.png?v=2"
+          alt=""
+          class="hero-fg-img"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
       <div class="container hero-stage">
-        <!-- Tipografía gigante en el fondo -->
-        <h1 class="hero-display-bg">
-          AGRO <span class="hero-accent">HERD</span>
-        </h1>
-
-        <!-- Anillo orbital sutil detrás del sujeto -->
-        <svg class="hero-orbit" viewBox="0 0 600 400" fill="none" aria-hidden="true">
-          <ellipse cx="300" cy="210" rx="220" ry="115" transform="rotate(-18 300 210)" stroke="currentColor" stroke-width="2"></ellipse>
-        </svg>
-
-        <!-- Imagen recortada centrada de la vaca con caravana -->
-        <div class="hero-subject">
-          <img
-            src="./assets/images/cow-hero.png"
-            alt="Vaca Holstein identificada con caravana amarilla RFID 11158"
-            fetchpriority="high"
-            width="455"
-            height="450"
-          >
-        </div>
-
-        <!-- Fila inferior centrada debajo de la vaca -->
         <div class="hero-bottom-bar">
           <div class="hero-bottom-copy">
+            <h1>Gestión Ganadera Inteligente</h1>
             <p class="hero-subtitle">
               Control individual en tiempo real, lectura <strong>RFID handheld</strong> y operación <strong>100% offline</strong> para cada animal de tu rodeo.
             </p>
             <div class="hero-actions">
-              <button type="button" class="btn btn-pill btn-deep btn-lg" command="show-modal" commandfor="demo-dialog" data-open-demo>
+              <button type="button" class="btn btn-pill btn-signal btn-lg" command="show-modal" commandfor="demo-dialog" data-open-demo>
                 Solicitar demo
                 <span aria-hidden="true">↗</span>
               </button>
-              <a class="btn btn-pill btn-white-outline btn-lg" href="#sistema">
+              <a class="btn btn-pill btn-dark-glass btn-lg" href="#sistema">
                 Ver el sistema
               </a>
             </div>
@@ -537,7 +538,7 @@
               <div class="team-card-head">
                 <div>
                   <h3>Eduardo Medina</h3>
-                  <span class="team-role">Comercial</span>
+                  <span class="team-role">Desarrollo Comercial y Vinculación Estratégica</span>
                 </div>
                 <span class="team-discipline-icon" aria-hidden="true" title="Área Comercial">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
