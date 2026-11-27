@@ -418,12 +418,12 @@ a {
 .hero-stage {
   position: relative;
   z-index: 3;
-  min-height: clamp(460px, 64vh, 580px);
+  min-height: clamp(580px, 78vh, 700px);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-top: clamp(6rem, 11vw, 8.5rem);
-  padding-bottom: clamp(2.25rem, 4.5vw, 3.25rem);
+  padding-top: clamp(12rem, 24vw, 18rem);
+  padding-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
 }
 
 .hero-bottom-bar {
@@ -433,17 +433,17 @@ a {
 
 .hero-bottom-copy {
   width: 100%;
-  max-width: 640px;
+  max-width: 760px;
   min-width: 0;
   text-align: center;
 }
 
 .hero-bottom-copy h1 {
-  font-size: clamp(2rem, 4.2vw, 3.15rem);
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
   font-weight: 700;
   color: var(--ah-text-on-dark);
-  margin-bottom: 0.75rem;
-  text-shadow: 0 4px 18px rgba(6, 22, 13, 0.45);
+  margin-bottom: 0.65rem;
+  text-shadow: 0 4px 18px rgba(6, 22, 13, 0.5);
 }
 
 .hero-subtitle {
